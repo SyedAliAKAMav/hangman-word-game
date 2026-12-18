@@ -10,7 +10,7 @@ Hangman was one of my first university programming projects. This version revisi
 
 ## What it does
 
-- Three difficulty levels.
+- Three difficulty levels with 30 words across a range of categories.
 - Interactive keyboard and physical keyboard support.
 - Dynamic SVG illustrations.
 - Word categories and optional clues.
@@ -38,10 +38,18 @@ Open `index.html` in your browser.
 
 That's it.
 
+## Run the tests
+
+With Node.js 18 or newer installed, run the dependency-free game-logic tests:
+
+```bash
+node --test tests/game.test.cjs
+```
+
+The tests cover guesses, repeated letters, wins, losses, invalid inputs, completed rounds and word-bank integrity. They test the game rules, not browser rendering.
+
 ## What's next
 
-- Automated game-logic tests.
-- Expanded word library.
 - Integration of the original coursework implementation.
 
 ---
